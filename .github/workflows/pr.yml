@@ -22,7 +22,7 @@ jobs:
   # listed here, so a new module joins this list.
   terraform:
     name: Terraform
-    uses: zimmertr/yggdrasil/.github/workflows/terraform.yml@8d4f63f5244a500d4d39d5a0f29ebf0cad2f0b67 # v3.1.7
+    uses: zimmertr/yggdrasil/.github/workflows/terraform.yml@c95a2e5f8985b37af8051ff79b49a39609e5ca95 # v3.1.8
     with:
       directories: . bootstrap modules/gpu_worker modules/node modules/pci_device modules/talos_image
     permissions:
