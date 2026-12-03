@@ -20,7 +20,7 @@ cluster = {
   vip                     = "192.168.40.10"
   talos_version           = "v1.14.7"
   talos_config_version    = "v1.14.2"
-  kubernetes_version      = "v1.37.2"
+  kubernetes_version      = "v1.37.3"
   external_cloud_provider = true
   expose_metrics          = true
 }
