@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-09
-- Decider: Claude, while validating v2 on `test` (T23)
+- Decider: TJ, while validating v2 on `test` (T23)
 - Issues and PRs: T23, the TKS v2 PR
 
 ## Context

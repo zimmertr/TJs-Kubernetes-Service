@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-09
-- Decider: Claude, within the scope TJ set for T21 (keep it small)
+- Decider: TJ, for T21 (keep it small)
 - Issues and PRs: T21, the TKS v2 PR
 
 ## Context
