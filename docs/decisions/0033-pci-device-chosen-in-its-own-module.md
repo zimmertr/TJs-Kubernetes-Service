@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-10
-- Decider: Claude, for T27
+- Decider: TJ, for T27
 - Issues and PRs: #89
 
 ## Context

@@ -6,7 +6,7 @@ This file guides Claude Code (claude.ai/code) when it works in this repository.
 
 TJ's Kubernetes Service (TKS) builds Talos Linux Kubernetes clusters on Proxmox VE with Terraform, using the `bpg/proxmox` and `siderolabs/talos` providers. It is open source and has users other than TJ. One Terraform root builds one cluster per workspace (TJ runs `stable` and `test` on the host `earth`). An optional `gpu_worker` module adds a Talos worker with a host GPU passed through. An optional `bootstrap/` root creates Proxmox users and tokens from `vars/bootstrap.tfvars`: the one Terraform runs as, and ones for things running in the cluster.
 
-v2 is under construction. The pinned issue `[Epic] TKS v2 and the GPU worker` holds the PRD: a snapshot of intent at sign-off, not maintained afterwards. Its sub-issues `[T1]`–`[T32]` are the plan, tracked on the "TKS v2 + GPU" Project with "blocked by" relationships. The issues are the only living plan, so no plan or PRD files are committed. Work one task at a time, tick its checklist as subtasks land, and edit the issue when a task's scope changes.
+GitHub issues are the only living plan, so no plan or PRD files are committed. Work one issue at a time, tick its checklist as subtasks land, and edit the issue when its scope changes.
 
 ## Documentation
 
@@ -33,7 +33,7 @@ Every design decision gets a record in `docs/decisions/`, written in the same PR
 
 - **Never merge to `main` without TJ's approval.** Push branches and open PRs freely; TJ reviews in GitHub. Record: [0019](docs/decisions/0019-a-handful-of-prs.md)
 - **Never run anything against real infrastructure without TJ's approval for that run.** That means `terraform apply` or `destroy`, `talosctl`, SSH to a Proxmox host, or Proxmox API calls, read-only commands included. The one exception is reading from TJ's clusters with `kubectl`, which needs no approval; changing anything with `kubectl` still does. Mocked tests and lint run freely.
-- **Work in a clone under `/tmp`, not in TJ's checkout.** TJ runs several agents at once.
+- **Work in a clone in the session's scratchpad, not in TJ's checkout.** TJ runs several agents at once.
 - **PR titles are conventional commits** (`feat:`, `fix:`, `docs:`, `ci:`, …; `!` for breaking). The squash commit title is the PR title, and it decides the release version. Record: [0013](docs/decisions/0013-ci-and-semver-releases.md)
 - **Ship tests with behavior.** `terraform test` with `mock_provider` covers validation, resource counts and planned values. A behavior change without a test is incomplete.
 - **TKS assumes a ready hypervisor.** It manages cluster-scoped Proxmox objects only: VMs, pools, image files, PCI mappings. Host settings (APT, IOMMU, ZFS and storage options, drivers) belong in Bootstrap-Proxmox or are done by hand. The one exception is the optional `bootstrap/` root for Proxmox users. Records: [0004](docs/decisions/0004-ready-hypervisor.md), [0026](docs/decisions/0026-bootstrap-creates-integration-users.md)
