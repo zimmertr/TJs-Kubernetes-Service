@@ -26,7 +26,7 @@ permissions: {}
 jobs:
   release:
     name: Release
-    uses: zimmertr/yggdrasil/.github/workflows/release.yml@510f8cb777c74e506a078ed2337fff9c40e67c5b # v3.2.6
+    uses: zimmertr/yggdrasil/.github/workflows/release.yml@c9b81213e12659f7479cc3770a2ac52dce689c39 # v3.2.8
     # GitHub refuses the whole run when a module job asks for more than the
     # caller grants, even a job the dry run skips, so a PR grants write too.
     # Only the module's Tag and Release job uses it, and never in a dry run.
