@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   scorecard:
     name: Scorecard
-    uses: zimmertr/yggdrasil/.github/workflows/scorecard.yml@3eef768733bfbf24cab7f40642c728e7e99a7bfc # v3.2.9
+    uses: zimmertr/yggdrasil/.github/workflows/scorecard.yml@8f2bdb4b7f32902d079886095742654626da716e # v3.3.1
     permissions:
       contents: read
       security-events: write # the SARIF upload to code scanning
