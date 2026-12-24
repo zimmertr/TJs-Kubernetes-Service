@@ -59,3 +59,4 @@ The new record says `Supersedes NNNN` in its status line. The old record changes
 | [0040](0040-renovate-rules-come-from-yggdrasils-preset.md) | Renovate's shared rules come from yggdrasil's preset, and every update waits seven days | 2026-11-11 | Accepted. Supersedes 0038 in part. Superseded in part by 0041 |
 | [0041](0041-kubernetes-minors-merge-themselves.md) | Kubernetes minors merge themselves like every other update below a major | 2026-11-21 | Accepted. Supersedes 0012 and 0040 in part |
 | [0042](0042-ci-takes-yggdrasil-v3.md) | CI takes yggdrasil v3: the scripts are shellchecked by the lint module, and Scorecard runs | 2026-11-21 | Accepted. Supersedes 0038 and 0039 in part |
+| [0043](0043-recovery-is-a-documented-procedure.md) | Recovery after a Proxmox reinstall is a documented procedure, done by hand on the host | 2026-12-23 | Accepted |
