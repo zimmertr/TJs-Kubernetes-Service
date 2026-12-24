@@ -196,6 +196,7 @@ More detailed documentation can be found in the [docs](docs) directory:
 | [Configuration](docs/CONFIGURATION.md)      | Every input variable, generated from the code                 |
 | [Architecture](docs/ARCHITECTURE.md)        | What TKS creates and how it fits together                     |
 | [Security](docs/SECURITY_GUIDE.md)          | Credentials, secrets in Terraform state, and scanning         |
+| [Recovery](docs/RECOVERY.md)                | Bringing clusters back after Proxmox is reinstalled           |
 | [CI/CD](docs/CICD.md)                       | Checks, releases, and dependency updates                      |
 | [Decisions](docs/decisions/README.md)       | Architectural decision records explaining why TKS is built the way it is |
 | [Contributing](CONTRIBUTING.md)             | How to propose a change                                       |
