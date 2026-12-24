@@ -3,7 +3,7 @@
 - Status: Accepted
 - Date: 2026-12-23
 - Decider: TJ
-- Issues and PRs: #PRNUMBER
+- Issues and PRs: #202
 
 ## Context
 
